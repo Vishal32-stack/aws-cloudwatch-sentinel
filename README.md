@@ -85,7 +85,7 @@ stress-ng --cpu 8 --io 4 --vm 2 --vm-bytes 128m --timeout 10m
 
 ### 1️⃣ EC2 instance
 <p align="center">
-  <img src="screenshots/01-ec2.png" alt="1️⃣ EC2 instance" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.05.02%E2%80%AFPM.png" alt="1️⃣ EC2 instance" width="900">
   <br><em>Instance running with status checks passed</em>
 </p>
 
