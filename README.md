@@ -116,7 +116,7 @@ stress-ng --cpu 8 --io 4 --vm 2 --vm-bytes 128m --timeout 10m
 ### 6️⃣ Email alert
 <p align="center">
   <img src="Screenshot%202026-12-24%20at%206.13.22%E2%80%AFPM.png" alt="3️⃣ CPU stress test" width="900">
-  <br><em>Notification sent by Amazon SNS</em>
+  <br><em>Notification sent by google mail</em>
 </p>
 
 ### 7️⃣ Dashboard
