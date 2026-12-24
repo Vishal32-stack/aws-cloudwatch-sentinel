@@ -91,11 +91,11 @@ stress-ng --cpu 8 --io 4 --vm 2 --vm-bytes 128m --timeout 10m
 
 ### 2️⃣ SNS subscription
 <p align="center">
-  <img src="Screenshot%202026-12-24%20at%206.08.08%E2%80%AFPM.png" alt="2️⃣ SNS subscription" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.05.02%E2%80%AFPM.png" alt="1️⃣ EC2 instance" width="900">
   <br><em>Email subscription confirmed</em>
 </p>
 
-### 3️⃣ CPU stress test
+### 3️⃣ CPU stress test / Dummy Traffic
 <p align="center">
   <img src="Screenshot%202026-12-24%20at%206.08.08%E2%80%AFPM.png" alt="2️⃣ SNS subscription" width="900">
   <br><em>Generating load with stress-ng</em>
@@ -125,7 +125,6 @@ stress-ng --cpu 8 --io 4 --vm 2 --vm-bytes 128m --timeout 10m
   <br><em>CPU and status check metrics</em>
 </p>
 
-<img src="Screenshot%202026-12-24%20at%206.05.02%E2%80%AFPM.png" alt="1️⃣ EC2 instance" width="900">
 
 ## 🧹 Cleanup
 
