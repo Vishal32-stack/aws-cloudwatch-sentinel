@@ -125,6 +125,8 @@ stress-ng --cpu 8 --io 4 --vm 2 --vm-bytes 128m --timeout 10m
   <br><em>CPU and status check metrics</em>
 </p>
 
+<img src="Screenshot%202026-12-24%20at%206.05.02%E2%80%AFPM.png" alt="1️⃣ EC2 instance" width="900">
+
 ## 🧹 Cleanup
 
 To avoid charges, terminate the EC2 instance, then delete the alarms, dashboard and SNS topic.
