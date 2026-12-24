@@ -91,37 +91,37 @@ stress-ng --cpu 8 --io 4 --vm 2 --vm-bytes 128m --timeout 10m
 
 ### 2️⃣ SNS subscription
 <p align="center">
-  <img src="screenshots/02-sns.png" alt="2️⃣ SNS subscription" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.08.08%E2%80%AFPM.png" alt="2️⃣ SNS subscription" width="900">
   <br><em>Email subscription confirmed</em>
 </p>
 
 ### 3️⃣ CPU stress test
 <p align="center">
-  <img src="screenshots/04-stress.png" alt="3️⃣ CPU stress test" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.13.22%E2%80%AFPM.png" alt="3️⃣ CPU stress test" width="900">
   <br><em>Generating load with stress-ng</em>
 </p>
 
 ### 4️⃣ Alarm triggered
 <p align="center">
-  <img src="screenshots/03-alarms.png" alt="4️⃣ Alarm triggered" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.15.46%E2%80%AFPM.png" alt="4️⃣ Alarm triggered" width="900">
   <br><em>High CPU alarm in ALARM state</em>
 </p>
 
 ### 5️⃣ CPU graph
 <p align="center">
-  <img src="screenshots/05-graph.png" alt="5️⃣ CPU graph" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.19.12%E2%80%AFPM.png" alt="5️⃣ CPU graph" width="900">
   <br><em>CPU crossing the 70% threshold and recovering</em>
 </p>
 
 ### 6️⃣ Email alert
 <p align="center">
-  <img src="screenshots/06-email.png" alt="6️⃣ Email alert" width="900">
+  <img src="Screenshot%202026-12-24%20at%206.24.38%E2%80%AFPM.png" alt="6️⃣ Email alert" width="900">
   <br><em>Notification sent by Amazon SNS</em>
 </p>
 
 ### 7️⃣ Dashboard
 <p align="center">
-  <img src="screenshots/07-dashboard.png" alt="7️⃣ Dashboard" width="900">
+  <img src="Image%2024-12-26%20at%205.55%E2%80%AFPM.png" alt="7️⃣ Dashboard" width="900">
   <br><em>CPU and status check metrics</em>
 </p>
 
